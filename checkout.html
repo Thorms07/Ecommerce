@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow | Checkout</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <h1 class="logo">ShopNow</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="checkout.html" class="active">Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="checkout-page">
+        <h2>Checkout</h2>
+
+        <section class="cart-items">
+            <article class="cart-item">
+                <img src="images/product1.jpg" alt="Wireless Headphones">
+                <section class="item-details">
+                    <h3>Wireless Headphones</h3>
+                    <p>Quantity: 1</p>
+                    <p>$45</p>
+                </section>
+            </article>
+        </section>
+
+        <section class="checkout-form">
+            <h3>Shipping Information</h3>
+            <form>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Address</label>
+                <input type="text" placeholder="Enter your address" required>
+
+                <label>Payment Method</label>
+                <select>
+                    <option>Credit Card</option>
+                    <option>Bank Transfer</option>
+                    <option>Pay on Delivery</option>
+                </select>
+
+                <button type="submit" class="btn">Place Order</button>
+            </form>
+        </section>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 ShopNow. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
